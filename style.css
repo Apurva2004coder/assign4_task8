@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background-color: rgb(150, 244, 241);
+}
+
+h1{
+    text-align: center;
+}
+
+.d1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+}
+
+.card{
+    height: 25vh;
+    width: 100%;
+    max-width: 250px;
+    padding: 10px;
+}
+
+.card > div {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgb(31, 28, 28);
+    text-align: center;
+}
+@media (min-width: 1024px) {
+    .d1 {
+        justify-content: center;
+        gap: 24px;
+        padding: 24px;
+    }
+
+    .card {
+        width: calc(25% - 24px);
+        min-width: 220px;
+        height: 180px;
+    }
+}
+
+.red{
+    background-color: #f87171;
+}
+.orange{
+    background-color: #fb923c;
+}
+.Amber{
+    background-color: #fbbf24;
+}
+.Yellow{
+    background-color: #facc15;
+}
+.lime{
+    background-color: #a3e635;
+}
+.green{
+    background-color: #4ade80;
+}
+.embrald{
+    background-color: #34d399;
+}
+.cyan{
+    background-color: #22d3ee;
+}
+.light blue{
+    background-color: #38bdf8;
+}
+.blue{
+    background-color: #60a5fa;
+}
+.indigo{
+    background-color: #818cf8;
+}
+.purple{
+    background-color: #c084fc;
+}
+.fuchsia{
+    background-color: #e879f9;
+}
+.pink{
+    background-color: #f472b6;
+}
+.rose{
+    background-color: #fb7185;
+}
